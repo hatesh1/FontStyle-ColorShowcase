@@ -1,0 +1,36 @@
+@font-face {
+    font-family: 'Lobster Two';
+    src: url('./fonts/LobsterTwo-Italic.ttf');
+}
+
+*{
+    font-family: "Lobster Two";
+    color: #ffffff;
+}
+
+body{
+background: #020024;
+background: linear-gradient(114deg, rgba(2, 0, 36, 1) 0%, rgba(5, 5, 100, 0.98) 67%, rgb(1, 74, 89) 100%);
+}
+
+h1{
+    color: rgb(158, 209, 166);
+    font-size: 2.4em;
+}
+
+h2{
+    color: rgb(190, 69, 69);
+    font-size: 1.6em;
+}
+
+a{
+    color: rgb(219, 182, 109);
+}
+
+p{
+    color: rgb(230, 144, 118);
+}
+
+p,a{
+    font-size: 1.4em;
+}
